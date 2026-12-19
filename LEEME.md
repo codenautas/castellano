@@ -6,6 +6,7 @@ Mensajes en castellano para algunos módulos de node.js asociados a backend-plus
 [![npm-version](https://img.shields.io/npm/v/castellano.svg)](https://npmjs.org/package/castellano)
 [![downloads](https://img.shields.io/npm/dm/castellano.svg)](https://npmjs.org/package/castellano)
 [![build](https://github.com/codenautas/castellano/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/codenautas/castellano/actions/workflows/build-and-test.yml)
+[![sonar](https://sonarcloud.io/api/project_badges/measure?project=codenautas_castellano&metric=alert_status)](https://sonarcloud.io/summary/overall?id=codenautas_castellano)
 [![qa-control](https://github.com/codenautas/castellano/actions/workflows/qa-control.yml/badge.svg)](https://github.com/codenautas/castellano/actions/workflows/qa-control.yml)
 
 <!--multilang buttons-->
