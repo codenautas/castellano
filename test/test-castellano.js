@@ -1,6 +1,6 @@
 "use strict";
 
-var assert = require('assert').strict;
+var assert = require('assert').strict; // eslint-disable-line unicorn/prefer-node-protocol -- it runs in the browser, where require-bro resolves 'assert' and not 'node:assert'
 
 function botones(dialogo){
     return Array.prototype.slice.call(dialogo.querySelectorAll('button'));
